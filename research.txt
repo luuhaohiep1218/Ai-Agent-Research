@@ -1,0 +1,31 @@
+------ Research Output ------/nTimestamp: 2026-03-06 16:33:11
+This is a sample text to save in a file using Python.
+
+------ Research Output ------/nTimestamp: 2026-03-06 16:41:25
+
+    Topic: NestJS
+
+    Summary:
+    NestJS is a progressive Node.js framework designed for building efficient and scalable server-side applications. Leveraging TypeScript, NestJS features a modular architecture and uses dependency injection inspired by Angular, making it suitable for enterprise-grade applications. It abstracts common Node frameworks such as Express and Fastify and provides robust capabilities for building RESTful APIs, GraphQL, and websocket-based applications. NestJS is popular for its strong typing, testability, and maintainable code structure.
+
+    Sources:
+    Wikipedia (NestJS), nestjs.io, NestJS Roadmap, recent web documentation
+    
+
+------ Research Output ------/nTimestamp: 2026-03-06 16:51:55
+Vietnam
+
+------ Research Output ------/nTimestamp: 2026-03-06 16:51:59
+
+    Topic: Vietnam
+
+    Summary:
+    Vietnam, officially the Socialist Republic of Vietnam (SRV), is a country located in Southeast Asia, known for its rich history, diverse culture, and significant economic development in recent decades. The country has a population of nearly 100 million and features a unique blend of influences from Chinese, French, and indigenous cultures. Its capital is Hanoi, and Ho Chi Minh City is its largest metropolis. Vietnam has transitioned from a planned economy to a market-oriented one, becoming one of Asia’s fastest-growing economies. It is also famous for landscapes like Ha Long Bay and important historical sites such as the Cu Chi Tunnels.
+
+    Sources:
+    Wikipedia: Vietnam
+    
+
+------ Research Output ------/nTimestamp: 2026-03-06 16:54:14
+Microservices là một kiến trúc phần mềm trong đó một ứng dụng được cấu trúc dưới dạng một tập hợp các dịch vụ nhỏ, mỗi dịch vụ thực hiện một chức năng kinh doanh riêng biệt và giao tiếp với nhau thông qua các giao thức nhẹ như HTTP hoặc API. Kiến trúc này giúp các hệ thống dễ dàng mở rộng, triển khai và duy trì, cũng như tăng tính linh hoạt và khả năng phục hồi của phần mềm.
+
